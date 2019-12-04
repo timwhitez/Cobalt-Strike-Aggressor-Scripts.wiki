@@ -10,6 +10,13 @@
 
 ![](https://github.com/timwhitez/Cobalt-Strike-Aggressor-Scripts/raw/master/wiki-img/170102.png)
 
+## mshta web_delivery
+
+![](https://github.com/timwhitez/Cobalt-Strike-Aggressor-Scripts/raw/master/wiki-img/mshta.png)
+![](https://github.com/timwhitez/Cobalt-Strike-Aggressor-Scripts/raw/master/wiki-img/mshta2.png)
+![](https://github.com/timwhitez/Cobalt-Strike-Aggressor-Scripts/raw/master/wiki-img/mshta3.png)
+![](https://github.com/timwhitez/Cobalt-Strike-Aggressor-Scripts/raw/master/wiki-img/mshta4.png)
+
 ## Check-VM
 
 ![](https://github.com/timwhitez/Cobalt-Strike-Aggressor-Scripts/raw/master/wiki-img/vm.png)
