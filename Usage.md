@@ -1,13 +1,11 @@
 ## Elevate
 
 ![](https://github.com/timwhitez/Cobalt-Strike-Aggressor-Scripts/raw/master/wiki-img/elevate.png)
-
 ![](https://github.com/timwhitez/Cobalt-Strike-Aggressor-Scripts/raw/master/wiki-img/elexp.png)
 
 ## 17-010
 
 ![](https://github.com/timwhitez/Cobalt-Strike-Aggressor-Scripts/raw/master/wiki-img/17010.png)
-
 ![](https://github.com/timwhitez/Cobalt-Strike-Aggressor-Scripts/raw/master/wiki-img/170102.png)
 
 ## mshta web_delivery
